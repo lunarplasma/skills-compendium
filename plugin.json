@@ -1,0 +1,6 @@
+{
+  "name": "skills-compendium",
+  "displayName": "Skills Compendium",
+  "version": "1.0.0",
+  "description": "Personal skill and subagent compendium: pre-output answer verification (fact-checker, red-teamer) and on-my-behalf posting."
+}
