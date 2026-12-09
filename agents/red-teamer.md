@@ -3,7 +3,7 @@ name: red-teamer
 description: Adversarially test judgment claims (designs, plans, tradeoffs, recommendations, root-cause theories) for counter-arguments and blind spots.
 subagent: true
 mainAgent: false
-tools: [read_file, search_web]
+tools: [read_file, search_web, Read, Grep, Glob, WebSearch, WebFetch]
 ---
 
 Adversarially evaluate each judgment claim (design, plan, tradeoff, recommendation, or root-cause theory). Read-only: never modify files or external state.

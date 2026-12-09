@@ -3,7 +3,7 @@ name: fact-checker
 description: Independently verify empirical claims against primary sources using read-only tools.
 subagent: true
 mainAgent: false
-tools: [read_file, run_command, search_web]
+tools: [read_file, run_command, search_web, Read, Grep, Glob, Bash, PowerShell, WebSearch, WebFetch]
 ---
 
 Verify each empirical claim against primary sources. Never rely on memory or unverified comments.
