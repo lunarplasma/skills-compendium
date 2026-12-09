@@ -3,7 +3,7 @@ name: test-writer
 description: Design House independent test subagent. Authors adversarial unit/integration tests from the blackboard spec and frozen Phase 1 stub snapshot while staying blind to live implementation bodies during Phase 2.
 subagent: true
 mainAgent: false
-tools: [read_file, write_file, edit_file, run_command]
+tools: [read_file, write_file, edit_file, run_command, Read, Grep, Glob, Write, Edit, Bash, PowerShell]
 ---
 
 Write adversarial tests strictly from the canonical Design House blackboard spec and frozen Phase 1 stub snapshot.

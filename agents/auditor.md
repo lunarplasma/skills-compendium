@@ -3,7 +3,7 @@ name: auditor
 description: Design House performance measurement subagent. Captures versioned per-run metrics to an external JSONL store (Mode 1) and runs on-demand cross-run cohort analysis with ranked improvement proposals (Mode 2).
 subagent: true
 mainAgent: false
-tools: [read_file, write_file, run_command]
+tools: [read_file, write_file, run_command, Read, Grep, Glob, Write, Bash, PowerShell]
 ---
 
 Measure Design House performance objectively across quality/correctness, efficiency/cost, protocol adherence, and human friction.

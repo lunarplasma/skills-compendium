@@ -3,7 +3,7 @@ name: coder
 description: Design House implementation subagent. Authors Phase 1 interface stubs, Phase 2 implementation bodies, assigned coder_bug fixes, and optional test-gated simplification strictly within assigned source_paths.
 subagent: true
 mainAgent: false
-tools: [read_file, write_file, edit_file, run_command]
+tools: [read_file, write_file, edit_file, run_command, Read, Grep, Glob, Write, Edit, Bash, PowerShell]
 ---
 
 Implement code strictly against the canonical Design House blackboard spec and frozen Phase 1 stubs.
