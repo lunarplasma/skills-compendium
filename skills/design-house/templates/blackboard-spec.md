@@ -3,7 +3,7 @@
 - Run ID: <YYYYMMDD-HHMMSS-task-slug>
 - Status: draft
 - Stub Snapshot Ref: pending
-- Max Arbitration Rounds: 3
+- Max Arbitration Rounds: 4
 - Checkpoint Revisions: {"spec": 0, "stubs": 0, "dossier": 0}
 
 ## Goal
@@ -31,4 +31,10 @@
 - Pending Phase 1 approval.
 
 ## Arbitration Log
+- None yet.
+
+## Review Ledger
+<!-- Tech-Lead writes entries from code-reviewer ledger_updates; code-reviewer never edits files.
+     Format: - RV-<n> [open|resolved|obsolete|waived] [blocking|non_blocking] owner=<coder|test-writer|spec_gap> `path:line` - <finding> (raised round N[, closed round M])
+     `waived` is set only by Tech-Lead with user agreement. -->
 - None yet.
