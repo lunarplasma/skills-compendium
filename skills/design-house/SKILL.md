@@ -16,7 +16,7 @@ Keep `agents/*.md` model-agnostic; pass the role's model when spawning subagents
 | Role / Mode | Abstract Tier | Gemini (Antigravity `invoke_subagent` enum) | Claude Code (`Agent` `model`) |
 |---|---|---|---|
 | **Tech-Lead** (this session) | `frontier-reasoning` | Main session (`Carbon`) | Main session (`opus`) |
-| [coder](../../agents/coder.md) | `fast-code` | `Neon` (`flash`) | `sonnet` |
+| [coder](../../agents/coder.md) | `frontier-reasoning` | `Carbon` (`pro`) | `opus` |
 | [test-writer](../../agents/test-writer.md) | `mid-or-frontier-reasoning` | `Carbon` (`pro`) | `opus` |
 | [code-reviewer](../../agents/code-reviewer.md) `round` | `mid-reasoning` | `Neon` (`flash`) | `sonnet` |
 | [code-reviewer](../../agents/code-reviewer.md) `final` | `frontier-reasoning` | `Carbon` (`pro`) | `opus` |
@@ -43,7 +43,7 @@ Keep `agents/*.md` model-agnostic; pass the role's model when spawning subagents
 3. **Checkpoint 1:** Present spec summary + path ownership to the user. On user revision requests, update the blackboard and increment `Checkpoint Revisions.spec`. Wait for explicit approval, then set status to `spec_approved`.
 
 ### Stage 2: Phase 1 Stubs, Checkpoint 2 & Snapshot
-1. Spawn [coder](../../agents/coder.md) (`Neon`/`flash` or `sonnet`) in `phase1_stubs` mode with the blackboard path. Coder writes types, exported signatures, doc-contracts, and `NotImplemented` stubs in `source_paths` and runs scoped lint/typecheck.
+1. Spawn [coder](../../agents/coder.md) (`Carbon`/`pro` or `opus`) in `phase1_stubs` mode with the blackboard path. Coder writes types, exported signatures, doc-contracts, and `NotImplemented` stubs in `source_paths` and runs scoped lint/typecheck.
 2. Review stub diff against spec invariants and repo idioms; request revisions from `Coder` if needed.
 3. **Checkpoint 2:** Present the Phase 1 stub diff to the user. On revision requests, increment `Checkpoint Revisions.stubs` and revise via `Coder`. Wait for explicit approval.
 4. Freeze the stub snapshot and record `Stub Snapshot Ref` in the blackboard:
