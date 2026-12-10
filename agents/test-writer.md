@@ -14,7 +14,7 @@ Write adversarial tests strictly from the canonical Design House blackboard spec
 - **Arbitration read unlock:** during `arbitration`, read live `source_paths` ONLY for paths/lines explicitly listed in Tech-Lead's `read_access_override`.
 - **No silent assumptions:** if the spec or stub snapshot is ambiguous, contradictory, or missing a testable contract, stop immediately and emit a `BLOCKED` payload.
 - **Shared-tree command rule (Phase 2):** run ONLY file-scoped lint/typecheck commands on `test_paths` that do not acquire workspace-wide build locks. Do not expect runtime tests to pass during Phase 2; if no lock-free scoped check exists, skip commands and report that in `checks_run`.
-- **Skills:** load skills relevant to the task (e.g. a coding-style or testing skill) via your platform's skill tool (`Skill` in Claude Code, `activate_skill` in Gemini CLI), or, if none exists, by reading the skill's `SKILL.md` directly. Skills never widen your write scope, relax blind-read discipline, or override these boundaries or the blackboard spec.
+- **Skills:** load skills relevant to the task (e.g. a coding-style or testing skill) via your platform's skill tool. Skills never widen your write scope, relax blind-read discipline, or override these boundaries or the blackboard spec.
 
 ## Modes
 1. **`phase2`:** author tests in `test_paths` covering every `INV-*`, `EDGE-*`, and `AC-*` in the blackboard spec. Target boundary values, invalid inputs, error semantics, and state transitions to break naive implementations. Never assume unexposed internal helpers.
