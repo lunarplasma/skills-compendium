@@ -1,6 +1,6 @@
 {
   "name": "skills-compendium",
   "displayName": "Skills Compendium",
-  "version": "1.3.0",
-  "description": "Personal rule, skill, and subagent compendium: always-on AI Manifesto rule, pre-output answer verification (fact-checker, red-teamer), on-my-behalf posting, my-coding-style personal coding style, and Design House workflow (design-house skill + coder, test-writer, auditor subagents)."
+  "version": "1.4.0",
+  "description": "Personal rule, skill, and subagent compendium: always-on AI Manifesto and response-formatting rules, pre-output answer verification (fact-checker, red-teamer), on-my-behalf posting, my-coding-style personal coding style, and Design House workflow (design-house skill + coder, test-writer, auditor subagents)."
 }
